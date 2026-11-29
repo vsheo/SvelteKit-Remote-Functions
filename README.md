@@ -91,7 +91,7 @@ The code contains inline comments that explain each step.
 
 This repo belongs to my blog post about using form-based remote functions in a component-based architecture: why I chose this approach, how the data flows and which mistakes I made along the way.
 
-👉 **[Read the blog post]([LINK-TO-YOUR-BLOG](https://github.com/vsheo/i-love-web/wiki/Sveltekit-remote-functions))**
+👉 **[Read the blog post]([LINK-TO-YOUR-BLOG](https://github.com/vsheo/i-love-web/wiki/Sveltekit-remote-functions)])**
 
 ## Resources
 
